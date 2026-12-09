@@ -54,7 +54,7 @@ The designs differ in **how the number is chosen** and **how it is shown to the 
   number's content is held nearly constant while the last token of the hash window still
   changes. The design of record.
 - **40-digit window-k** (`--context 40`): the same, with a 40-digit number. A 15-digit
-  number spans only ~4 tokens on the Claude tokenizer; a 40-digit one spans ~13, enough to
+  number spans 5 tokens on the Claude tokenizer; a 40-digit one spans 14, enough to
   fill a longer hash window so the sentence opening never enters it.
 - **no-echo** (`--noecho`): the number is given in the prompt as spaced digits (`4 7 3 8 ...`)
   with an instruction to write it compactly. In the standard template the model sees the
@@ -73,7 +73,7 @@ by shuffling all ninety cells; median over 100 bootstraps of a 10,000-permutatio
 rates are clipped away from 0 and 1 before the logit; each opening is centered on its own
 median across numbers; and the null shuffles numbers *within* each opening rather than
 across the whole grid. Shuffling across openings is only valid if the opening has no effect
-on the choice, and on Claude models the opening explains 70-80% of the variation in the
+on the choice, and on Claude models the opening explains 71-81% of the variation in the
 fruit rate, so the published null is inflated and the test is close to blind. The
 corrected null is the exchangeability that holds under no watermark. It fires on Gemini's
 masking-immune grids, stays null on Gemini's masked grids and on GPT, and by injection

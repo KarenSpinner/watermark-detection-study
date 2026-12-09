@@ -67,7 +67,7 @@ echoed window-k grid:
   number is not echoed, weakly with a 15-digit number and strongly with a 40-digit one.
   Of the sibling models Anthropic lists as not yet marked, Sonnet 5 is null on the same
   prompts and Opus 4.8 shows only the small, differently-patterned trace noted above. The parsimonious reading is that Anthropic's masking rule treats the
-  prompt as already-seen context, and that its hash window is longer than the four tokens
+  prompt as already-seen context, and that its hash window is longer than the five tokens
   a 15-digit number spans.
 - **Claude Opus 4.8 and Sonnet 5 are not watermarked** on any echoed design or the 15-digit
   no-echo design, with a corrected statistic that would catch a x3 tilt. Sonnet 5 is also
